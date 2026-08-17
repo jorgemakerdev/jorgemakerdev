@@ -1,14 +1,14 @@
 # Hey, I'm Jorge!
 
-**Game & Software Engineer | Gameplay & Systems · Graphics & Runtime · Developer Tools | JavaScript/TypeScript · C# · C++ · Rust**
+**Gameplay & Systems · Graphics & Runtime · Developer Tools | JavaScript/TypeScript · C# · C++ · Rust**
 
-I build software around games, from gameplay systems and real-time graphics to developer tools and performance-sensitive applications. My work spans web and native environments, with a focus on practical systems that integrate into real production workflows.
+I build software around games, from gameplay systems and real-time graphics to developer tools and performance-sensitive applications. My work spans both web and native environments, often crossing engine, runtime, and tooling boundaries.
 
 I also run **[Dragon Refuge](https://dragonrefuge.net/)**, where I work with studios and independent developers on games, plugins, tools, and custom software.
 
 ---
 
-## About Me
+## What I Work On
 
 - **Gameplay & Systems:** mechanics, movement and collision, UI systems, plugins, integrations, and game-specific tooling
 - **Graphics & Runtime:** PixiJS, WebGL, WebAssembly, rendering/runtime integrations, animation systems, and performance work
